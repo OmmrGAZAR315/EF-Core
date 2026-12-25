@@ -11,10 +11,6 @@ namespace GymManagement.Contexts
 
         }
 
-        //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        //{
-        //    optionsBuilder.UseSqlServer("Server=localhost;DataBase=GymDbG02;User Id=sa;Password=YourStrong!Passw0rd;TrustServerCertificate=true");
-        //}
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
